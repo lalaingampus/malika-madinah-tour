@@ -26,6 +26,14 @@ export default function HomePage() {
   const galleryRef = useRef(null);
   const testimonialRef = useRef(null);
 
+  const packageSoldBySrc = new Map(packageCards.map((item) => [item.image, Boolean(item.sold)]));
+  const activePromoPackage =
+    packageCards.find((item) => item.id === "itikaf-ramadhan-2027" && !item.sold) ||
+    packageCards.find((item) => !item.sold && item.promo);
+  const promoPoster = activePromoPackage
+    ? { id: `promo-${activePromoPackage.id}`, name: activePromoPackage.title, src: activePromoPackage.image, sold: false }
+    : { id: "promo-september", name: "Poster September", src: septemberPosterImage, sold: true };
+
   const uploadedOrFallbackPosters =
     posters.length > 0
       ? posters
@@ -39,14 +47,21 @@ export default function HomePage() {
           { id: "dummy-poster-home-8", name: "Dummy Poster Paket 8", src: extraPosterImage7 },
         ];
 
-  const promoPoster = { id: "promo-september", name: "Poster September", src: septemberPosterImage };
   const displayPosters = Array.from(
     new Map(
       [
         promoPoster,
+        ...packageCards.map((item) => ({
+          id: `package-poster-${item.id}`,
+          name: item.title,
+          src: item.image,
+          sold: Boolean(item.sold),
+        })),
         ...uploadedOrFallbackPosters,
-        ...packageCards.map((item) => ({ id: `package-poster-${item.id}`, name: item.title, src: item.image })),
-      ].map((item) => [item.src, item])
+      ].map((item) => [
+        item.src,
+        { ...item, sold: item.sold ?? packageSoldBySrc.get(item.src) ?? false },
+      ])
     ).values()
   );
 
@@ -294,8 +309,15 @@ export default function HomePage() {
         </div>
         <div className="mt-5 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 sm:mt-0 sm:grid sm:grid-cols-2 sm:overflow-visible lg:grid-cols-3">
           {displayPosters.map((poster) => (
-            <article key={poster.id} className="mx-auto w-[86%] flex-none snap-center overflow-hidden rounded-2xl bg-white shadow-soft sm:w-auto">
+            <article key={poster.id} className="relative mx-auto w-[86%] flex-none snap-center overflow-hidden rounded-2xl bg-white shadow-soft sm:w-auto">
               <img src={poster.src} alt={poster.name || "Poster promo"} className="h-auto w-full object-contain" />
+              {poster.sold && (
+                <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/35">
+                  <span className="-rotate-12 rounded-xl border-4 border-white/90 bg-red-600/85 px-5 py-2 text-2xl font-black uppercase tracking-[0.16em] text-white shadow-lg sm:text-3xl">
+                    SOLD OUT
+                  </span>
+                </div>
+              )}
             </article>
           ))}
         </div>
