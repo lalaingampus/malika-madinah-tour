@@ -1,6 +1,12 @@
 import dokumentasi1 from "../../assets/dokumentasi1.jpeg";
 import dokumentasi2 from "../../assets/dokumentasi2.jpeg";
 import dokumentasi3 from "../../assets/dokumentasi3.jpeg";
+import highlightBandaraJeddah from "../../assets/highlight-bandara-jeddah.jpeg";
+import highlightUmrohDesemberBandara from "../../assets/highlight-umroh-desember-bandara.jpeg";
+import highlightMasjidilHaram1 from "../../assets/highlight-masjidil-haram-1.jpeg";
+import highlightJabalUhudDesember from "../../assets/highlight-jabal-uhud-desember.jpeg";
+import highlightMasjidilHaram2 from "../../assets/highlight-masjidil-haram-2.jpeg";
+import highlightJabalRahmahDesember from "../../assets/highlight-jabal-rahmah-desember.jpeg";
 import img1 from "../../assets/img1.jpeg";
 import img3 from "../../assets/img3.jpeg";
 
@@ -36,6 +42,36 @@ export const features = [
 
 export const gallerySlides = [
   {
+    title: "Rombongan Umroh Akhir Tahun 18 Desember 2026 di Bandara",
+    image: highlightUmrohDesemberBandara,
+    description: "Pelepasan dan kebersamaan jamaah Umroh Akhir Tahun keberangkatan 18 Desember 2026.",
+  },
+  {
+    title: "Kedatangan Jamaah di Bandara Jeddah",
+    image: highlightBandaraJeddah,
+    description: "Momen tiba di Tanah Suci bersama rombongan jamaah dan tim pendamping.",
+  },
+  {
+    title: "Pelataran Masjidil Haram & Menara Zamzam",
+    image: highlightMasjidilHaram1,
+    description: "Kebersamaan jamaah di pelataran Masjidil Haram dengan latar Menara Zamzam.",
+  },
+  {
+    title: "Ziarah Jabal Uhud Umroh Akhir Tahun",
+    image: highlightJabalUhudDesember,
+    description: "Dokumentasi ziarah jamaah Umroh Akhir Tahun 18 Desember 2026 di Madinah.",
+  },
+  {
+    title: "Jamaah di Pelataran Masjidil Haram",
+    image: highlightMasjidilHaram2,
+    description: "Suasana hangat kebersamaan jamaah setelah rangkaian ibadah di Masjidil Haram.",
+  },
+  {
+    title: "Ziarah Jabal Rahmah Umroh Akhir Tahun",
+    image: highlightJabalRahmahDesember,
+    description: "Momen kebersamaan rombongan Umroh Akhir Tahun 18 Desember 2026 di Jabal Rahmah.",
+  },
+  {
     title: "Rombongan Jamaah di Area Masjid",
     image: dokumentasi1,
     description: "Momen kebersamaan jamaah saat menjalankan rangkaian ibadah bersama tim pendamping.",
@@ -51,12 +87,12 @@ export const gallerySlides = [
     description: "Suasana khusyuk jamaah di sekitar Masjid Nabawi saat program ibadah berlangsung.",
   },
   {
-    title: "Makkah Al-Mukarramah",
+    title: "Makkah Al-Mukarramah 1",
     image: img1,
     description: "Kebersamaan jamaah di Tanah Suci menjadi bagian dari dokumentasi perjalanan kami.",
   },
   {
-    title: "Makkah Al-Mukarramah",
+    title: "Makkah Al-Mukarramah 2",
     image: img3,
     description: "Kebersamaan jamaah di Tanah Suci menjadi bagian dari dokumentasi perjalanan kami.",
   },

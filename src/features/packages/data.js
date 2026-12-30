@@ -7,6 +7,8 @@ import liburanDesemberImage from "../../assets/WhatsApp Image 2026-06-15 at 10.3
 import liburanJanuariImage from "../../assets/WhatsApp Image 2026-06-15 at 10.52.37.jpeg";
 import liburanJanuari2027Image from "../../assets/WhatsApp Image 2026-06-15 at 10.57.25.jpeg";
 import syawal2027Image from "../../assets/WhatsApp Image 2026-06-15 at 22.07.09.jpeg";
+import awalRamadhan2027Image from "../../assets/brosur-awal-ramadhan-feb-2027.jpeg";
+import itikafRamadhan2027Image from "../../assets/brosur-itikaf-ramadhan-feb-2027.jpeg";
 
 export const packageCards = [
   {
@@ -21,12 +23,12 @@ export const packageCards = [
     hotelMakkah: "Jada Ajyad",
     hotelMadinah: "Mukhtar Al Gharbi",
     promo: true,
-    seats: 20,
+    seats: 0,
     tags: ["City Tour Thaif", "Visa", "Makan 3x", "Air Zam-Zam 5L"],
     price: "Rp 25.000.000",
     image: plusThaifSeptemberImage,
     badge: "Promo",
-    sold: false,
+    sold: true,
     description:
       "Program umroh plus Thaif dengan city tour, hotel strategis, dan pilihan maskapai premium untuk perjalanan ibadah yang nyaman.",
     includes: [
@@ -79,11 +81,11 @@ export const packageCards = [
     hotelMakkah: "Jada Ajyad",
     hotelMadinah: "Mukhtar Al Gharbi",
     promo: false,
-    seats: 18,
+    seats: 0,
     tags: ["Plus Thaif", "Saudia", "Makan 3x", "Air Zam-Zam 5L"],
     price: "Rp 29.000.000",
     image: plusThaifDesemberImage,
-    sold: false,
+    sold: true,
     description:
       "Program umroh plus Thaif keberangkatan Desember dengan maskapai Saudia dan akomodasi strategis sesuai brosur.",
     includes: [
@@ -107,12 +109,12 @@ export const packageCards = [
     hotelMakkah: "Jada Ajyad",
     hotelMadinah: "Mukhtar Al Gharbi",
     promo: true,
-    seats: 16,
+    seats: 0,
     tags: ["Premium", "Plus Thaif", "Visa", "Maskapai Pilihan"],
     price: "Rp 26.000.000",
     image: plusThaifPremiumImage,
     badge: "Promo",
-    sold: false,
+    sold: true,
     description:
       "Varian paket plus Thaif dengan pilihan maskapai premium dan hotel strategis untuk jamaah yang ingin perjalanan lebih fleksibel.",
     includes: [
@@ -136,11 +138,11 @@ export const packageCards = [
     hotelMakkah: "Waha Ajyad",
     hotelMadinah: "Mukhtar Al Gharbi",
     promo: false,
-    seats: 14,
+    seats: 0,
     tags: ["Plus Thaif", "Visa", "Makan 3x", "Sekamar Ber 4"],
     price: "Rp 28.500.000",
     image: sekamarBer4Image,
-    sold: false,
+    sold: true,
     description:
       "Paket umroh plus Thaif dengan skema sekamar berempat, maskapai Saudia, dan fasilitas lengkap sesuai brosur November 2026.",
     includes: [
@@ -164,11 +166,11 @@ export const packageCards = [
     hotelMakkah: "Jada Ajyad / Setaraf",
     hotelMadinah: "Mukhtar Al Gharbi / Setaraf",
     promo: false,
-    seats: 24,
+    seats: 0,
     tags: ["Liburan", "City Tour", "Saudia", "Family Friendly"],
     price: "Mulai Rp 29.000.000",
     image: liburanDesemberImage,
-    sold: false,
+    sold: true,
     description:
       "Paket musim liburan Desember dengan pilihan quad, triple, dan double, cocok untuk keluarga maupun rombongan.",
     includes: [
@@ -192,11 +194,11 @@ export const packageCards = [
     hotelMakkah: "Fajr Badie 4 / Badr Almassa",
     hotelMadinah: "Mukhtar Al Gharbi",
     promo: false,
-    seats: 12,
+    seats: 0,
     tags: ["Liburan", "IndiGo", "City Tour", "Quad/Triple/Double"],
     price: "Mulai Rp 24.900.000",
     image: liburanJanuariImage,
-    sold: false,
+    sold: true,
     description:
       "Paket liburan Januari dengan pilihan kamar quad, triple, dan double serta free city tour Makkah dan Madinah.",
     includes: [
@@ -235,6 +237,63 @@ export const packageCards = [
       "Pendamping ibadah",
       "Maskapai IndiGo",
       "Layanan amanah dan profesional",
+    ],
+  },
+  {
+    id: "awal-ramadhan-2027",
+    title: "Paket Umroh Awal Ramadhan",
+    date: "04 Februari 2027",
+    duration: "13 Hari",
+    departure: "Februari 2027",
+    category: "Awal Ramadhan",
+    airport: "Soekarno-Hatta (CGK)",
+    airline: "Saudia Airlines",
+    hotelMakkah: "Jada Ajyad / Setaraf",
+    hotelMadinah: "Mukhtar Al Gharbi / Setaraf",
+    promo: false,
+    seats: 25,
+    tags: ["Awal Ramadhan", "13 Hari", "Saudia Airlines", "All In"],
+    price: "Mulai Rp 33.000.000",
+    image: awalRamadhan2027Image,
+    sold: false,
+    description:
+      "Program Umroh Awal Ramadhan 13 hari dengan fasilitas All In, maskapai Saudia Airlines, dan pilihan kamar Quad (sekamar ber 4).",
+    includes: [
+      "Tiket pesawat PP ekonomi",
+      "Hotel Makkah & Madinah",
+      "Makan fullboard 3x sehari",
+      "Transportasi selama umroh",
+      "Visa umroh",
+      "Asuransi perjalanan & buku panduan ibadah",
+    ],
+  },
+  {
+    id: "itikaf-ramadhan-2027",
+    title: "Paket Umrah Itikaf Ramadhan",
+    date: "25 Februari 2027",
+    duration: "17 Hari",
+    departure: "Februari 2027",
+    category: "Itikaf Ramadhan",
+    airport: "Soekarno-Hatta (CGK)",
+    airline: "Lion Air (Direct)",
+    hotelMakkah: "Mather Al Jiwar / Jada Ajyad",
+    hotelMadinah: "Mukhtar Al Gharbi",
+    promo: true,
+    seats: 20,
+    tags: ["Itikaf Ramadhan", "Lebaran di Makkah", "17 Hari", "Tiket Confirmed"],
+    price: "Mulai Rp 39.000.000",
+    image: itikafRamadhan2027Image,
+    badge: "Tiket Confirmed",
+    sold: false,
+    description:
+      "Paket Spesial Umrah Itikaf Ramadhan & Lebaran di Makkah program 17 hari dengan penerbangan direct Lion Air, termasuk sahur dan ifthor selama di Makkah (tersedia pilihan sekamar ber 7 Rp 39 jt dan sekamar ber 4 Rp 49 jt).",
+    includes: [
+      "Tiket pesawat PP ekonomi (Lion Air Direct)",
+      "Sahur & ifthor selama di Makkah",
+      "Air zam-zam 5 liter",
+      "Buku panduan ibadah",
+      "Asuransi perjalanan",
+      "Visa Arab Saudi & transportasi selama umroh",
     ],
   },
   {
